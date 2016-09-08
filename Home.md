@@ -18,7 +18,7 @@ Bleed. Flow. And remember to code.
 
 We are available in Social Media Channels
 
- - [Our Website](http://mozillatn.github.io/]
+ - [Our Website](http://mozillatn.github.io/)
  - [Twitter](https://twitter.com/mozillaTN)
  - [Facebook](https://www.facebook.com/MozillaTN/)
  - [Telegram](https://telegram.me/mozillatn)
