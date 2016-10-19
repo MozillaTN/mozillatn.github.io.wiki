@@ -13,6 +13,13 @@
 ***
 # Coimbatore
 * Sri Krishna College of Engineering and Technology - [Prasanth](https://web.telegram.org/#/im?p=@prasanthp96)
+* SNS College of Technology - [Paarttipaabhalaji](https://web.telegram.org/#/im?p=@Paarttipaa), [Nagaraj.V](https://web.telegram.org/#/im?p=@nagarajnaidu), [Dhinesh kumar](https://web.telegram.org/#/im?p=@Dhinesh_Aj),
+[Kavya](https://web.telegram.org/#/im?p=@Kavya_kumaravel), [Pavithra](https://web.telegram.org/#/im?p=@PaviThespesia), 
+[Surenthran](https://web.telegram.org/#/im?p=@surenvino),
+
+
+
+
 
 ***
 
