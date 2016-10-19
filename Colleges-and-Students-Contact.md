@@ -37,6 +37,8 @@
 ***
 
 # Tanjore
+  SASTRA University - [Selva Makilan] (https://telegram.me/SelvaMakilan)
+                    - [Jayesh Ram] (https://telegram.me/JayeshRam)
 
 ***
 
