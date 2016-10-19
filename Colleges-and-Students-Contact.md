@@ -1,13 +1,13 @@
 **This page will share the important contact information about contributors in various colleges**
 
 
-* [Chennai](#Chennai)
-* [Coimbatore](#Coimbatore)
-* [Madurai](#Madurai)
-* [Salem](#Salem)
-* [Trichy](#Trichy)
-* [Tanjore](#Tanjore)
-* [Villupuram](#Villupuram)
+* [Chennai](#chennai)
+* [Coimbatore](#coimbatore)
+* [Madurai](#madurai)
+* [Salem](#salem)
+* [Trichy](#trichy)
+* [Tanjore](#tanjore)
+* [Villupuram](#villupuram)
 
 # Chennai
 ***
