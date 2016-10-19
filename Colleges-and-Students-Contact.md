@@ -15,7 +15,7 @@
 # Coimbatore
 * Sri Krishna College of Engineering and Technology - [Prasanth](https://web.telegram.org/#/im?p=@prasanthp96)
 * SNS College of Technology - [Paarttipaabhalaji](https://web.telegram.org/#/im?p=@Paarttipaa), [Nagaraj.V](https://web.telegram.org/#/im?p=@nagarajnaidu)
-* Amritha School of Engineering - [Gowtham Venkat](https://web.telegram.org/#/im?p=@GowthamVenkat)
+* Amrita School of Engineering - [Gowtham Venkat](https://web.telegram.org/#/im?p=@GowthamVenkat)
 
 
 
