@@ -27,7 +27,7 @@
 ***
 
 # Salem
-* Dhirajlal Institute of Technology - [Ashley](https://web.telegram.org/#/im?p=@ashly_rose) , [Bhuvana](https://web.telegram.org/#/im?p=@kbmfsa)
+* Dhirajlal Institute of Technology - [Ashley](https://web.telegram.org/#/im?p=@ashly_rose) , [Bhuvana](https://web.telegram.org/#/im?p=@kbmfsa) , [Fahima Zulfath](https://web.telegram.org/#/im?p=@Zulfath)
 * knowledge institute of technology - [Karthik A R](https://web.telegram.org/#/im?p=@Aadhin)
 
 ***
