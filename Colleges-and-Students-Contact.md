@@ -37,8 +37,8 @@
 ***
 
 # Tanjore
-  SASTRA University - [Selva Makilan] (https://telegram.me/SelvaMakilan) , [Jayesh Ram] (https://telegram.me/JayeshRam).
-  Kings College of Engineering - [Baranitharan] (https://web.telegram.org/#/im?p=@BaraniCool).
+* SASTRA University - [Selva Makilan] (https://telegram.me/SelvaMakilan) , [Jayesh Ram] (https://telegram.me/JayeshRam).
+* Kings College of Engineering - [Baranitharan] (https://web.telegram.org/#/im?p=@BaraniCool).
 
 ***
 
