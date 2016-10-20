@@ -29,6 +29,8 @@
 # Salem
 * Dhirajlal Gandhi College of Technology - [Ashley](https://web.telegram.org/#/im?p=@ashly_rose) , [Bhuvana](https://web.telegram.org/#/im?p=@kbmfsa) , [Fahima Zulfath](https://web.telegram.org/#/im?p=@Zulfath)
 * knowledge institute of technology - [Karthik A R](https://web.telegram.org/#/im?p=@Aadhin)
+*VSA GROUP OF INSTITUTIONS -[Prem Ananth:
+https://web.telegram.org/#/im?p=@Rockstarprem007]
 * AVS Engineering College - [Govindarajan Sivaraj](https://web.telegram.org/#/im?p=@govindarajan_sivaraj)
 
 ***
