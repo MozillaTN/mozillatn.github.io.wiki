@@ -33,8 +33,7 @@
 * AVS Engineering College - [Govindarajan Sivaraj](https://web.telegram.org/#/im?p=@govindarajan_sivaraj)
 
 
-*VSA GROUP OF INSTITUTIONS - [PREMANANTH]
-(https://web.telegram.org/#/im?p=@Rockstarprem007)
+* VSA GROUP OF INSTITUTIONS - [PREMANANTH] (https://web.telegram.org/#/im?p=@Rockstarprem007)
 
 # Trichy
 
