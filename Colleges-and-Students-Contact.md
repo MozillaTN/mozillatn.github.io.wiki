@@ -11,6 +11,7 @@
 
 # Chennai
 ➡ St.Joseph's Institute Of Technology - [Prathyum Ramesh](https://web.telegram.org/#/im?p=@MalluSwag)
+* KCG College of Technology - [Sayaji](https://web.telegram.org/#/im?p=@sayajis), [Soundarya](https://web.telegram.org/#/im?p=@soundaryak)
 
 ***
 # Coimbatore
