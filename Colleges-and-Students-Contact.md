@@ -5,6 +5,7 @@
 * [Coimbatore](#coimbatore)
 * [Madurai](#madurai)
 * [Salem](#salem)
+* [Sathyamangalam](#Sathyamangalam)
 * [Trichy](#trichy)
 * [Tanjore](#tanjore)
 * [Villupuram](#villupuram)
@@ -38,6 +39,9 @@
 
 # Trichy
 
+***
+# Sathyamangalam
+*Bannari amman institute of technology-[Vinith ](https://telegram.me/vinith_vini),
 ***
 
 # Tanjore
