@@ -15,8 +15,8 @@
 
 ***
 # Coimbatore
-* Sri Krishna College of Engineering and Technology - [Prasanth](https://web.telegram.org/#/im?p=@prasanthp96)
-* Sri Krishna College of Engineering and Technology - [Lokeshwaran.A](https://web.telegram.org/#/im?p=@Lokeshwaran97)
+* Sri Krishna College of Engineering and Technology - [Prasanth](https://web.telegram.org/#/im?p=@prasanthp96), [Lokeshwaran.A](https://web.telegram.org/#/im?p=@Lokeshwaran97),[balaji venkatesan] (https://web.telegram.org/#/im?p=@?Balajivenkatesan )
+
 * SNS College of Technology - [Paarttipaabhalaji](https://web.telegram.org/#/im?p=@Paarttipaa), [Nagaraj.V](https://web.telegram.org/#/im?p=@nagarajnaidu),[ DhineshKumar M](https://web.telegram.org/#/im?p=@dhinesh_aj)
 * Amrita School of Engineering - [Gowtham Venkat](https://web.telegram.org/#/im?p=@GowthamVenkat)
 * Sankara College of Science and Commerce - [Ramki M] (https://web.telegram.org/#/im?p=@Ramki73)
@@ -47,9 +47,5 @@
 ***
 
 # Villupuram
-
-***
-# coimbatore
-* Sri krishna college of engineering and technology - [balaji venkatesan] (https://web.telegram.org/#/im?p=@?Balajivenkatesan
 
 ***
