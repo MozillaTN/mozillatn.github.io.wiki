@@ -1,7 +1,7 @@
 Club Lead: 
 [Paarttipaabhalaji](http://paarttipaa.blogspot.in/)
-Telegram: @Paarttipaa
-Twitter: @paarilovely
+;Telegram: @Paarttipaa
+;Twitter: @paarilovely
 
 
 Club Members:
