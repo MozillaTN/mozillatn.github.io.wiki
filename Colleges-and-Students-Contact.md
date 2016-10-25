@@ -31,7 +31,7 @@
 ***
 
 # Salem
-* Dhirajlal Gandhi College of Technology - [Ashley](https://web.telegram.org/#/im?p=@ashly_rose) , [Bhuvana](https://web.telegram.org/#/im?p=@kbmfsa) , [Fahima Zulfath](https://web.telegram.org/#/im?p=@Zulfath) , [Santhoshini Ramesh](https://web.telegram.org/#/im?p=@Santhoshini) , [SRI AISHVARYA](https://web.telegram.org/#/im?p=@Sriaishvarya)
+* Dhirajlal Gandhi College of Technology - [Ashly](https://web.telegram.org/#/im?p=@ashly_rose) , [Bhuvana](https://web.telegram.org/#/im?p=@kbmfsa) , [Fahima Zulfath](https://web.telegram.org/#/im?p=@Zulfath) , [Santhoshini Ramesh](https://web.telegram.org/#/im?p=@Santhoshini) , [Sri Aishvarya](https://web.telegram.org/#/im?p=@Sriaishvarya)
 * knowledge institute of technology - [Karthik A R](https://web.telegram.org/#/im?p=@Aadhi)
 * AVS Engineering College - [Govindarajan Sivaraj](https://web.telegram.org/#/im?p=@govindarajan_sivaraj)
 * VSA Group of Institutions - [Premananth] (https://web.telegram.org/#/im?p=@Rockstarprem007)
