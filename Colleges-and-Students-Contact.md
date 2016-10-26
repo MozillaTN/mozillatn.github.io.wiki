@@ -11,7 +11,7 @@
 * [Villupuram](#villupuram)
 
 # Chennai
-* St.Joseph's Institute Of Technology - [Prathyum Ramesh](https://web.telegram.org/#/im?p=@MalluSwag), [Survesh Jones](https://web.telegram.org/#/im?p=@looneyTaz),[Sriram](https://web.telegram.org/#/im?p=@sriram)
+* St.Joseph's Institute Of Technology - [Prathyum Ramesh](https://web.telegram.org/#/im?p=@MalluSwag), [Survesh Jones](https://web.telegram.org/#/im?p=@looneyTaz),[Sriram](https://web.telegram.org/#/im?p=@sriramsds)
 * KCG College of Technology - [Sayaji](https://web.telegram.org/#/im?p=@sayajis), [Soundarya](https://web.telegram.org/#/im?p=@soundaryak)
 * Sri Sairam Institute Of Technology - [Narendra Santhosh](https://web.telegram.org/#/im?p=@narensanthosh)
 
