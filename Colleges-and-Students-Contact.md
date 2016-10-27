@@ -42,8 +42,7 @@
 
 ***
 # Sathyamangalam
-* Bannari amman institute of technology-[Vinith ](https://telegram.me/vinith_vini)
-
+* Bannari Amman Institute of Technology-[Vinith ](https://telegram.me/vinith_vini)I
 ***
 
 # Tanjore
