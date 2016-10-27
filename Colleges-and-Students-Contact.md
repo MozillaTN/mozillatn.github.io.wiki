@@ -42,8 +42,8 @@
 
 ***
 # Sathyamangalam
-* Bannari Amman Institute of Technology-[Vinith ](https://telegram.me/vinith_vini)
-***
+* Bannari Amman Institute of Technology-[Vinith](https://telegram.me/vinith_vini)
+
 
 # Tanjore
 * SASTRA University - [Selva Makilan] (https://telegram.me/SelvaMakilan) , [Jayesh Ram] (https://telegram.me/JayeshRam).
