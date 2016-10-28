@@ -23,6 +23,10 @@
 * Amrita School of Engineering - [Gowtham Venkat](https://web.telegram.org/#/im?p=@GowthamVenkat)
 * Sankara College of Science and Commerce - [Ramki M] (https://web.telegram.org/#/im?p=@Ramki73)
 * Dr.Mahalingam College of Engineering and Technology Pollachi. - [J.Mano] ( https://web.telegram.org/#/im?p=@Mano Kar)
+* Suguna College of Engineering - [Prranesh.M.B] ( https://web.telegram.org/#/im?p=@Prranesh)
+
+
+
 
 
 
