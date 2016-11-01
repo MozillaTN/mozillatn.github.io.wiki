@@ -56,5 +56,4 @@
 ***
 
 # Villupuram
-* University College of Engineering,Villupuram - [Manimaran] (https://web.telegram.org/#/im?p=@manimaran_k) - [Farooq khan] (https://web.telegram.org/#/im?p=@vsfarooqkhan)
-***
+* University College of Engineering,Villupuram - [Manimaran] (https://web.telegram.org/#/im?p=@manimaran_k) ,[Farooq khan] (https://web.telegram.org/#/im?p=@vsfarooqkhan)
