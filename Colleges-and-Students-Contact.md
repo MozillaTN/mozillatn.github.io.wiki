@@ -15,6 +15,10 @@
 * KCG College of Technology - [Sayaji](https://web.telegram.org/#/im?p=@sayajis), [Soundarya](https://web.telegram.org/#/im?p=@soundaryak)
 * Sri Sairam Institute Of Technology - [Narendra Santhosh](https://web.telegram.org/#/im?p=@narensanthosh)
 
+* SRM University - [Shikhar Singh](https://web.telegram.org/#/im?p=@Shikharsingh03), 
+                   [Aryan Srivastava](https://web.telegram.org/#/im?p=@@AryanSrivastva), 
+                   [Rohit Raj](https://web.telegram.org/#/im?p=@BlahatRohit)
+
 ***
 # Coimbatore
 * Sri Krishna College of Engineering and Technology - [Prasanth](https://web.telegram.org/#/im?p=@prasanthp96), [Lokeshwaran.A](https://web.telegram.org/#/im?p=@Lokeshwaran97),[balaji venkatesan] (https://web.telegram.org/#/im?p=@?Balajivenkatesan )
